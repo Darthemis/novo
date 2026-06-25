@@ -1,0 +1,3 @@
+/* Estilo Stack — painéis full-viewport com scroll-snap */
+html { scroll-snap-type: y proximity; }
+.snap-panel { scroll-snap-align: start; }

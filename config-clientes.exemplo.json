@@ -1,0 +1,89 @@
+{
+  "_comentario": "EXEMPLO de site-cliente gerado pelo mesmo motor. Tema CLARO (quiet luxury), logo monograma, portfólio OFF, depoimentos ON. Copie sobre config-clientes.json e rode `npm run build`.",
+
+  "brand": {
+    "name": "Clínica Lumina",
+    "suffix": "· Estética",
+    "tagline": "A beleza que não precisa gritar. Estética avançada, por hora marcada.",
+    "email": "contato@clinicalumina.com.br",
+    "domain": "clinicalumina.com.br",
+    "metaTitle": "Clínica Lumina — Estética avançada",
+    "metaDescription": "Clínica de estética avançada. Protocolos sob medida, atendimento por hora marcada.",
+    "ogTitle": "Clínica Lumina — Estética avançada",
+    "ogDescription": "Protocolos sob medida, atendimento por hora marcada."
+  },
+
+  "logo": { "variant": "monogram", "showInitials": true, "initials": "CL" },
+
+  "theme": {
+    "ink": "#EFE8DF",
+    "inkSoft": "#E7DCCE",
+    "surface": "#E1D4C2",
+    "surface2": "#DBCDB9",
+    "line": "#D7C7B2",
+    "bone": "#2B2622",
+    "boneDim": "#7C6F60",
+    "accent": "#B0894F",
+    "accentDeep": "#8A6B3B"
+  },
+
+  "fonts": {
+    "sans": "Jost",
+    "serif": "Cormorant Garamond",
+    "mono": "Jost"
+  },
+
+  "sections": {
+    "exclusividade": true,
+    "metodo": true,
+    "portfolio": false,
+    "processo": false,
+    "depoimentos": true,
+    "cta": true
+  },
+
+  "hero": {
+    "eyebrow": "Estética <span class=\"text-amber\">·</span> Bem-estar <span class=\"text-amber\">·</span> Cuidado",
+    "title": "A beleza que não<br class=\"hidden sm:block\" /> precisa gritar<span class=\"text-amber\">.</span>",
+    "subtitle": "Protocolos estéticos sob medida, em um ambiente que respira calma. Atendimento exclusivamente por agendamento.",
+    "image": "https://source.unsplash.com/1600x900/?luxury,spa,skincare,minimal",
+    "ctaPrimary": { "label": "Agendar avaliação", "href": "#aplicar" },
+    "ctaSecondary": { "label": "Conhecer", "href": "#metodo" }
+  },
+
+  "exclusividade": [
+    { "label": "Atendimento", "text": "Exclusivamente por hora marcada." },
+    { "label": "Protocolos", "text": "Personalizados para cada pele." },
+    { "label": "Ambiente", "text": "Privativo, calmo, sem pressa." }
+  ],
+
+  "metodo": {
+    "eyebrow": "A experiência",
+    "title": "Cuidado, em três tempos.",
+    "intro": "Cada detalhe pensado para que você sinta o resultado — e o caminho até ele.",
+    "pilares": [
+      { "num": "01", "title": "Avaliação", "text": "Análise de pele individual e definição do protocolo ideal para o seu objetivo." },
+      { "num": "02", "title": "Protocolo", "text": "Sessões conduzidas com tecnologia de ponta e produtos premium, no seu ritmo." },
+      { "num": "03", "title": "Manutenção", "text": "Acompanhamento contínuo para preservar e potencializar os resultados." }
+    ]
+  },
+
+  "processo": { "eyebrow": "", "title": "", "intro": "", "steps": [] },
+
+  "depoimentos": {
+    "eyebrow": "Depoimentos",
+    "title": "Quem sentiu a diferença.",
+    "items": [
+      { "quote": "Nunca me senti tão cuidada. O ambiente, o atendimento, o resultado — tudo impecável.", "author": "Marina A.", "role": "Cliente desde 2024" },
+      { "quote": "Pela primeira vez uma clínica entendeu minha pele. Resultados reais, sem promessas vazias.", "author": "Renata C.", "role": "Cliente" },
+      { "quote": "A experiência é de outro nível. Vale cada minuto da hora marcada.", "author": "Júlia M.", "role": "Cliente" }
+    ]
+  },
+
+  "cta": {
+    "eyebrow": "Agendamento",
+    "title": "Sua avaliação,<br/>por hora marcada<span class=\"text-amber\">.</span>",
+    "intro": "Atendemos um número limitado de clientes por dia para preservar a experiência. Deixe seus dados e retornamos para confirmar o melhor horário.",
+    "note": "Retorno em até 24 horas."
+  }
+}

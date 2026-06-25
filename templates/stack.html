@@ -1,0 +1,86 @@
+<!--INCLUDE:partials/head.html-->
+<!--INCLUDE:partials/nav.html-->
+
+  <!-- ════════════════════ STACK · PAINÉIS FULL-VIEWPORT (scroll-snap) ════════════════════ -->
+  <main id="top">
+
+  <!-- Painel 1 · Hero -->
+  <section class="snap-panel min-h-screen flex flex-col justify-center relative overflow-hidden bg-ink">
+    <div class="dot-grid absolute inset-0 opacity-60"></div>
+    <div class="pointer-events-none absolute inset-0" style="background:radial-gradient(ellipse 60% 50% at 50% 50%, rgba({{THEME_ACCENT_RGB}},0.08), transparent 70%);"></div>
+    <div class="relative mx-auto max-w-5xl px-6 text-center">
+      <div class="reveal font-mono text-[11px] uppercase tracking-[0.4em] text-amber">{{hero.eyebrow}}</div>
+      <h1 class="reveal mt-8 text-6xl lg:text-8xl font-light leading-[1.0] tracking-tight text-bone">{{hero.title}}</h1>
+      <p class="reveal mt-8 mx-auto max-w-2xl text-xl font-light leading-relaxed text-bone-dim">{{hero.subtitle}}</p>
+      <div class="reveal mt-12 flex justify-center gap-4">
+        <a href="{{hero.ctaPrimary.href}}" class="inline-flex items-center gap-2 rounded-full bg-amber px-10 py-4 text-[15px] font-medium text-ink hover:bg-bone transition-colors duration-300">{{hero.ctaPrimary.label}}</a>
+      </div>
+    </div>
+    <div class="absolute bottom-10 inset-x-0 text-center font-mono text-[11px] uppercase tracking-[0.3em] text-bone-dim/60">role para descer</div>
+  </section>
+
+  <!-- Painel 2 · Método -->
+  <!--IF:sections.metodo-->
+  <section id="metodo" class="snap-panel min-h-screen flex flex-col justify-center bg-ink-soft">
+    <div class="mx-auto max-w-6xl px-6 w-full text-center">
+      <p class="font-mono text-[11px] uppercase tracking-[0.4em] text-amber">{{metodo.eyebrow}}</p>
+      <h2 class="mt-6 text-4xl lg:text-6xl font-light tracking-tight text-bone">{{metodo.title}}</h2>
+      <p class="mt-6 mx-auto max-w-2xl text-lg font-light leading-relaxed text-bone-dim">{{metodo.intro}}</p>
+      <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-12">
+        <!--EACH:metodo.pilares-->
+        <div>
+          <div class="text-5xl font-extralight text-amber leading-none">{{num}}</div>
+          <h3 class="mt-5 text-2xl font-light text-bone">{{title}}</h3>
+          <p class="mt-3 text-[15px] font-light leading-relaxed text-bone-dim">{{text}}</p>
+        </div>
+        <!--ENDEACH-->
+      </div>
+    </div>
+  </section>
+  <!--ENDIF-->
+
+  <!-- Painel 3 · Processo -->
+  <!--IF:sections.processo-->
+  <section id="processo" class="snap-panel min-h-screen flex flex-col justify-center bg-ink">
+    <div class="mx-auto max-w-6xl px-6 w-full text-center">
+      <p class="font-mono text-[11px] uppercase tracking-[0.4em] text-amber">{{processo.eyebrow}}</p>
+      <h2 class="mt-6 text-4xl lg:text-6xl font-light tracking-tight text-bone">{{processo.title}}</h2>
+      <p class="mt-6 mx-auto max-w-2xl text-lg font-light leading-relaxed text-bone-dim">{{processo.intro}}</p>
+      <div class="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        <!--EACH:processo.steps-->
+        <div>
+          <div class="text-4xl font-extralight text-amber leading-none">{{num}}</div>
+          <h3 class="mt-4 text-lg font-light text-bone">{{title}}</h3>
+          <p class="mt-2 text-sm font-light leading-relaxed text-bone-dim">{{text}}</p>
+        </div>
+        <!--ENDEACH-->
+      </div>
+    </div>
+  </section>
+  <!--ENDIF-->
+
+  <!-- Painel 4 · Depoimentos -->
+  <!--IF:sections.depoimentos-->
+  <section id="depoimentos" class="snap-panel min-h-screen flex flex-col justify-center bg-ink-soft">
+    <div class="mx-auto max-w-5xl px-6 w-full text-center">
+      <p class="font-mono text-[11px] uppercase tracking-[0.4em] text-amber">{{depoimentos.eyebrow}}</p>
+      <h2 class="mt-6 text-4xl lg:text-5xl font-light tracking-tight text-bone">{{depoimentos.title}}</h2>
+      <div class="mt-14 grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-14 text-left">
+        <!--EACH:depoimentos.items-->
+        <figure>
+          <blockquote class="text-lg font-light leading-relaxed text-bone">“{{quote}}”</blockquote>
+          <figcaption class="mt-6">
+            <p class="text-sm font-medium text-bone">{{author}}</p>
+            <p class="font-mono text-[11px] uppercase tracking-[0.2em] text-bone-dim mt-1">{{role}}</p>
+          </figcaption>
+        </figure>
+        <!--ENDEACH-->
+      </div>
+    </div>
+  </section>
+  <!--ENDIF-->
+
+  <!--INCLUDE:partials/cta.html-->
+  </main>
+<!--INCLUDE:partials/footer.html-->
+<!--INCLUDE:partials/scripts.html-->

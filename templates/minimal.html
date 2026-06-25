@@ -1,0 +1,76 @@
+<!--INCLUDE:partials/head.html-->
+<!--INCLUDE:partials/nav.html-->
+
+  <!-- ════════════════════ HERO · MINIMAL CENTRADO ════════════════════ -->
+  <main id="top">
+  <section class="text-center mx-auto max-w-3xl px-6 pt-48 pb-32 lg:pt-64 lg:pb-48">
+    <div class="reveal font-mono text-[11px] uppercase tracking-[0.4em] text-bone-dim">{{hero.eyebrow}}</div>
+    <h1 class="reveal mt-10 text-5xl sm:text-6xl lg:text-8xl font-light leading-[1.02] tracking-tight text-bone">{{hero.title}}</h1>
+    <p class="reveal mt-10 mx-auto max-w-xl text-lg lg:text-xl font-light leading-relaxed text-bone-dim">{{hero.subtitle}}</p>
+    <div class="reveal mt-12 flex justify-center">
+      <a href="{{hero.ctaPrimary.href}}" class="inline-flex items-center gap-2 rounded-full bg-amber px-10 py-4 text-[15px] font-medium text-ink hover:bg-bone transition-colors duration-300">
+        {{hero.ctaPrimary.label}}
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.6"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ════════════════════ MÉTODO · CENTRADO ════════════════════ -->
+  <!--IF:sections.metodo-->
+  <section id="metodo" class="scroll-mt-24 border-t border-line">
+    <div class="text-center mx-auto max-w-3xl px-6 py-28 lg:py-40">
+      <p class="font-mono text-[11px] uppercase tracking-[0.4em] text-amber">{{metodo.eyebrow}}</p>
+      <h2 class="mt-6 text-3xl lg:text-5xl font-light tracking-tight text-bone">{{metodo.title}}</h2>
+      <p class="mt-6 mx-auto max-w-xl text-lg font-light leading-relaxed text-bone-dim">{{metodo.intro}}</p>
+      <div class="mt-20 space-y-16">
+        <!--EACH:metodo.pilares-->
+        <div class="reveal">
+          <div class="font-mono text-sm text-amber">{{num}}</div>
+          <h3 class="mt-3 text-2xl font-light text-bone">{{title}}</h3>
+          <p class="mt-3 mx-auto max-w-lg text-[15px] font-light leading-relaxed text-bone-dim">{{text}}</p>
+        </div>
+        <!--ENDEACH-->
+      </div>
+    </div>
+  </section>
+  <!--ENDIF-->
+
+  <!-- ════════════════════ PROCESSO · CENTRADO ════════════════════ -->
+  <!--IF:sections.processo-->
+  <section id="processo" class="scroll-mt-24 border-t border-line">
+    <div class="text-center mx-auto max-w-4xl px-6 py-28 lg:py-40">
+      <p class="font-mono text-[11px] uppercase tracking-[0.4em] text-amber">{{processo.eyebrow}}</p>
+      <h2 class="mt-6 text-3xl lg:text-5xl font-light tracking-tight text-bone">{{processo.title}}</h2>
+      <p class="mt-6 mx-auto max-w-xl text-lg font-light leading-relaxed text-bone-dim">{{processo.intro}}</p>
+      <div class="mt-16 flex flex-wrap justify-center gap-x-12 gap-y-10">
+        <!--EACH:processo.steps-->
+        <div class="reveal max-w-[12rem]">
+          <div class="font-mono text-sm text-amber">{{num}}</div>
+          <h3 class="mt-2 text-lg font-light text-bone">{{title}}</h3>
+          <p class="mt-2 text-sm font-light leading-relaxed text-bone-dim">{{text}}</p>
+        </div>
+        <!--ENDEACH-->
+      </div>
+    </div>
+  </section>
+  <!--ENDIF-->
+
+  <!-- ════════════════════ DEPOIMENTOS · CENTRADO ════════════════════ -->
+  <!--IF:sections.depoimentos-->
+  <section id="depoimentos" class="scroll-mt-24 border-t border-line">
+    <div class="text-center mx-auto max-w-2xl px-6 py-28 lg:py-40 space-y-16">
+      <p class="font-mono text-[11px] uppercase tracking-[0.4em] text-amber">{{depoimentos.eyebrow}}</p>
+      <!--EACH:depoimentos.items-->
+      <figure class="reveal">
+        <blockquote class="text-2xl lg:text-3xl font-light leading-snug text-bone">“{{quote}}”</blockquote>
+        <figcaption class="mt-6 font-mono text-[11px] uppercase tracking-wider text-bone-dim">{{author}} · {{role}}</figcaption>
+      </figure>
+      <!--ENDEACH-->
+    </div>
+  </section>
+  <!--ENDIF-->
+
+  <!--INCLUDE:partials/cta.html-->
+  </main>
+<!--INCLUDE:partials/footer.html-->
+<!--INCLUDE:partials/scripts.html-->

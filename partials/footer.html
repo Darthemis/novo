@@ -1,0 +1,39 @@
+  <!-- ════════════════════ FOOTER ════════════════════ -->
+  <footer class="border-t border-line">
+    <div class="mx-auto max-w-7xl px-6 lg:px-10 py-16 flex flex-col lg:flex-row gap-10 lg:items-center lg:justify-between">
+      <div>
+        <div class="flex items-center gap-3">
+          {{LOGO_MARK}}
+          <span class="text-bone font-medium tracking-[0.14em]">{{brand.name}}</span>
+          <span class="text-bone-dim font-light tracking-[0.14em]">{{brand.suffix}}</span>
+        </div>
+        <p class="mt-4 max-w-xs text-sm font-light text-bone-dim">{{brand.tagline}}</p>
+      </div>
+      <div class="flex flex-col sm:flex-row gap-10 sm:gap-16">
+        <div>
+          <p class="font-mono text-[11px] uppercase tracking-[0.25em] text-bone-dim">Navegação</p>
+          <div class="mt-4 space-y-2 text-sm">
+            <!--IF:sections.metodo--><a href="#metodo" class="block text-bone-dim hover:text-bone transition-colors">Método</a><!--ENDIF-->
+            <!--IF:sections.portfolio--><a href="#trabalho" class="block text-bone-dim hover:text-bone transition-colors">Trabalho</a><!--ENDIF-->
+            <!--IF:sections.processo--><a href="#processo" class="block text-bone-dim hover:text-bone transition-colors">Processo</a><!--ENDIF-->
+            <!--IF:sections.depoimentos--><a href="#depoimentos" class="block text-bone-dim hover:text-bone transition-colors">Depoimentos</a><!--ENDIF-->
+            <!--IF:sections.estilos--><a href="#estilos" class="block text-bone-dim hover:text-bone transition-colors">Estilos</a><!--ENDIF-->
+          </div>
+        </div>
+        <div>
+          <p class="font-mono text-[11px] uppercase tracking-[0.25em] text-bone-dim">Contato</p>
+          <div class="mt-4 space-y-2 text-sm">
+            <!--IF:sections.cta--><a href="#aplicar" class="block text-amber hover:text-bone transition-colors">{{hero.ctaPrimary.label}}</a><!--ENDIF-->
+            <a href="mailto:{{brand.email}}" class="block text-bone-dim hover:text-bone transition-colors">{{brand.email}}</a>
+            <a href="https://wa.me/{{brand.whatsapp}}" target="_blank" rel="noopener" class="block text-bone-dim hover:text-bone transition-colors">WhatsApp · {{brand.whatsappDisplay}}</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-line">
+      <div class="mx-auto max-w-7xl px-6 lg:px-10 py-6 flex flex-col sm:flex-row gap-2 sm:items-center sm:justify-between text-[12px] text-bone-dim/70">
+        <p>© <span id="year">2026</span> {{brand.name}} {{brand.suffix}}. Todos os direitos reservados.</p>
+        <p class="font-mono">Atendimento por agendamento.</p>
+      </div>
+    </div>
+  </footer>

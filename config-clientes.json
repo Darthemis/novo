@@ -1,0 +1,101 @@
+{
+  "estilo": "editorial",
+  "showcase": true,
+
+  "brand": {
+    "name": "MODUS",
+    "suffix": "| Strategy",
+    "tagline": "Consultoria de operação e escala para clínicas de alta performance e consultórios premium que competem por resultado.",
+    "email": "contato@modusstrategy.com.br",
+    "whatsapp": "5511974191375",
+    "whatsappDisplay": "(11) 97419-1375",
+    "domain": "modusstrategy.com.br",
+    "metaTitle": "MODUS | Strategy — Operação e escala para o cuidado premium",
+    "metaDescription": "Consultoria de operação e escala para clínicas de alta performance e consultórios premium que competem por resultado. Posicionamento, automação de agenda e crescimento previsível.",
+    "ogTitle": "MODUS | Strategy — Operação e escala para o cuidado premium",
+    "ogDescription": "Para clínicas de alta performance e consultórios premium que competem por resultado. Operação e escala, não só design."
+  },
+
+  "logo": { "variant": "diamond", "showInitials": false, "initials": "" },
+
+  "theme": {
+    "ink": "#0C0C0C",
+    "inkSoft": "#111111",
+    "surface": "#171717",
+    "surface2": "#1F1F1F",
+    "line": "#2A2A2A",
+    "bone": "#F4F1EC",
+    "boneDim": "#9D978D",
+    "accent": "#C4922A",
+    "accentDeep": "#7A5C2E"
+  },
+
+  "fonts": {
+    "sans": "Inter",
+    "serif": "Playfair Display",
+    "mono": "JetBrains Mono"
+  },
+
+  "sections": {
+    "exclusividade": true,
+    "metodo": true,
+    "portfolio": true,
+    "processo": true,
+    "depoimentos": false,
+    "cta": true,
+    "estilos": true
+  },
+
+  "hero": {
+    "eyebrow": "Operação <span class=\"text-amber\">·</span> Escala <span class=\"text-amber\">·</span> Crescimento",
+    "title": "Operação e escala<br class=\"hidden sm:block\" /> para o cuidado premium<span class=\"text-amber\">.</span>",
+    "subtitle": "O MODUS | Strategy é o parceiro de <span class=\"text-bone\">operação e escala</span> de clínicas de <span class=\"text-bone\">alta performance</span> e consultórios <span class=\"text-bone\">premium</span> que competem por resultado. Estruturamos a máquina comercial inteira — posicionamento, automação de agenda e crescimento previsível. Não apenas o design.",
+    "image": "",
+    "ctaPrimary": { "label": "Aplicar para Consultoria", "href": "#aplicar" },
+    "ctaSecondary": { "label": "Ver trabalho", "href": "#trabalho" }
+  },
+
+  "exclusividade": [
+    { "label": "Acesso", "text": "Atendimento exclusivamente por agendamento." },
+    { "label": "Capacidade", "text": "Vagas limitadas a cada trimestre." },
+    { "label": "Critério", "text": "Cuidado premium — quem compete por resultado, não por preço." }
+  ],
+
+  "metodo": {
+    "eyebrow": "O método",
+    "title": "Três alavancas. Um sistema.",
+    "intro": "Não somos um estúdio de design. Operamos a frente comercial da sua clínica — do posicionamento ao paciente na cadeira.",
+    "pilares": [
+      { "num": "01", "title": "Posicionamento", "text": "Percepção de valor antes da primeira palavra. Marca, narrativa e presença calibradas para o paciente certo." },
+      { "num": "02", "title": "Operação", "text": "Agendamento, lembretes e follow-up que eliminam faltas e trabalho manual. Menos no-show, recepção leve, agenda cheia." },
+      { "num": "03", "title": "Escala", "text": "Funil que filtra curiosos e atrai os pacientes certos, com previsibilidade. Você decide quem entra na agenda — não o acaso." }
+    ]
+  },
+
+  "processo": {
+    "eyebrow": "O processo",
+    "title": "Seleção antes de contrato.",
+    "intro": "Não atendemos por ordem de chegada. Avaliamos o encaixe antes de qualquer proposta.",
+    "steps": [
+      { "num": "01", "title": "Aplicação", "text": "Você aplica. Avaliamos perfil, especialidade e potencial de crescimento." },
+      { "num": "02", "title": "Diagnóstico", "text": "Sessão de diagnóstico de marca e operação, por agendamento." },
+      { "num": "03", "title": "Proposta", "text": "Escopo fechado, prazo e entregáveis. Sem ambiguidade." },
+      { "num": "04", "title": "Execução", "text": "Design, build e automação. Entrega, treinamento e acompanhamento." }
+    ]
+  },
+
+  "depoimentos": {
+    "eyebrow": "Depoimentos",
+    "title": "O que dizem.",
+    "items": [
+      { "quote": "Pararam de perder horário com falta. A agenda encheu e ficou previsível.", "author": "—", "role": "Cliente" }
+    ]
+  },
+
+  "cta": {
+    "eyebrow": "Aplicação",
+    "title": "Atendemos por<br/>agendamento<span class=\"text-amber\">.</span>",
+    "intro": "Selecionamos um número limitado de projetos por trimestre. Se o encaixe existe, o primeiro passo é uma aplicação — não uma reunião de vendas.",
+    "note": "Resposta em até 48 horas úteis."
+  }
+}

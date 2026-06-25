@@ -1,0 +1,37 @@
+  <!-- ════════════════════ NAV ════════════════════ -->
+  <header id="nav" class="fixed top-0 inset-x-0 z-50 transition-all duration-500 border-b border-transparent">
+    <nav class="mx-auto max-w-7xl px-6 lg:px-10 h-20 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3 group">
+        {{LOGO_MARK}}
+        <span class="text-bone font-medium text-[15px] tracking-[0.14em]">{{brand.name}}</span>
+        <span class="text-bone-dim text-[15px] font-light tracking-[0.14em]">{{brand.suffix}}</span>
+      </a>
+
+      <div class="hidden md:flex items-center gap-10 text-[13px] tracking-wide text-bone-dim">
+        <!--IF:sections.metodo--><a href="#metodo" class="ul-grow hover:text-bone transition-colors">Método</a><!--ENDIF-->
+        <!--IF:sections.portfolio--><a href="#trabalho" class="ul-grow hover:text-bone transition-colors">Trabalho</a><!--ENDIF-->
+        <!--IF:sections.processo--><a href="#processo" class="ul-grow hover:text-bone transition-colors">Processo</a><!--ENDIF-->
+        <!--IF:sections.depoimentos--><a href="#depoimentos" class="ul-grow hover:text-bone transition-colors">Depoimentos</a><!--ENDIF-->
+        <!--IF:sections.estilos--><a href="#estilos" class="ul-grow hover:text-bone transition-colors">Estilos</a><!--ENDIF-->
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="{{hero.ctaPrimary.href}}"
+           class="hidden sm:inline-flex items-center gap-2 rounded-full bg-amber px-5 py-2.5 text-[13px] font-medium text-ink hover:bg-bone transition-colors duration-300">
+          {{hero.ctaPrimary.label}}
+        </a>
+        <button id="menuBtn" aria-label="Menu" class="md:hidden p-2 -mr-2 text-bone">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="1.4"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobileMenu" class="md:hidden hidden bg-ink-soft border-t border-line px-6 py-6 space-y-4 text-sm">
+      <!--IF:sections.metodo--><a href="#metodo"  class="block text-bone-dim hover:text-bone">Método</a><!--ENDIF-->
+      <!--IF:sections.portfolio--><a href="#trabalho" class="block text-bone-dim hover:text-bone">Trabalho</a><!--ENDIF-->
+      <!--IF:sections.processo--><a href="#processo" class="block text-bone-dim hover:text-bone">Processo</a><!--ENDIF-->
+      <!--IF:sections.depoimentos--><a href="#depoimentos" class="block text-bone-dim hover:text-bone">Depoimentos</a><!--ENDIF-->
+      <!--IF:sections.estilos--><a href="#estilos" class="block text-bone-dim hover:text-bone">Estilos</a><!--ENDIF-->
+      <a href="{{hero.ctaPrimary.href}}" class="block text-amber font-medium pt-2">{{hero.ctaPrimary.label}} →</a>
+    </div>
+  </header>

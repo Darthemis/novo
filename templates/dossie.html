@@ -1,0 +1,114 @@
+<!--INCLUDE:partials/head.html-->
+<!--INCLUDE:partials/nav.html-->
+
+  <!-- ════════════════════ DOSSIÊ · DOCUMENTO + ÍNDICE FIXO ════════════════════ -->
+  <main id="top">
+  <div class="mx-auto max-w-7xl px-6 lg:px-10 pt-36 lg:pt-44 pb-8">
+    <div class="lg:grid lg:grid-cols-12 lg:gap-16">
+
+      <!-- Índice (ToC) -->
+      <aside class="lg:col-span-3 lg:sticky lg:top-28 lg:self-start mb-14 lg:mb-0">
+        <p class="font-mono text-[11px] uppercase tracking-[0.3em] text-amber">Índice</p>
+        <nav class="mt-5 space-y-2.5 text-sm font-light">
+          <!--IF:sections.metodo--><a href="#metodo" class="block text-bone-dim hover:text-bone transition-colors">01 — Método</a><!--ENDIF-->
+          <!--IF:sections.processo--><a href="#processo" class="block text-bone-dim hover:text-bone transition-colors">02 — Processo</a><!--ENDIF-->
+          <!--IF:sections.depoimentos--><a href="#depoimentos" class="block text-bone-dim hover:text-bone transition-colors">03 — Depoimentos</a><!--ENDIF-->
+          <!--IF:sections.cta--><a href="#aplicar" class="block text-amber hover:text-bone transition-colors">04 — Aplicar</a><!--ENDIF-->
+        </nav>
+      </aside>
+
+      <!-- Documento -->
+      <article class="lg:col-span-9 max-w-2xl">
+        <p class="font-mono text-[11px] uppercase tracking-[0.3em] text-bone-dim">{{hero.eyebrow}}</p>
+        <h1 class="reveal mt-6 font-serif text-5xl lg:text-6xl leading-[1.08] text-bone">{{hero.title}}</h1>
+        <p class="reveal mt-8 font-serif text-xl leading-relaxed text-bone-dim">{{hero.subtitle}}</p>
+        <div class="reveal mt-10 flex flex-col sm:flex-row gap-4">
+          <a href="{{hero.ctaPrimary.href}}" class="inline-flex items-center justify-center gap-2 rounded-full bg-amber px-8 py-4 text-[15px] font-medium text-ink hover:bg-bone transition-colors duration-300">
+            {{hero.ctaPrimary.label}}
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.6"/></svg>
+          </a>
+          <a href="{{hero.ctaSecondary.href}}" class="inline-flex items-center justify-center gap-2 rounded-full border border-line px-8 py-4 text-[15px] font-light text-bone hover:border-amber hover:text-amber transition-colors duration-300">
+            {{hero.ctaSecondary.label}}
+          </a>
+        </div>
+
+        <!--IF:sections.exclusividade-->
+        <dl class="mt-12 border-y border-line divide-y divide-line">
+          <!--EACH:exclusividade-->
+          <div class="flex flex-col sm:flex-row sm:gap-8 py-4">
+            <dt class="sm:w-40 shrink-0 font-mono text-[11px] uppercase tracking-[0.25em] text-amber">{{label}}</dt>
+            <dd class="mt-1 sm:mt-0 text-sm font-light text-bone-dim">{{text}}</dd>
+          </div>
+          <!--ENDEACH-->
+        </dl>
+        <!--ENDIF-->
+
+        <!--IF:sections.metodo-->
+        <hr class="my-16 border-line" />
+        <section id="metodo" class="scroll-mt-28">
+          <div class="flex items-baseline gap-4">
+            <span class="font-mono text-sm text-amber">§ 01</span>
+            <p class="font-mono text-[11px] uppercase tracking-[0.3em] text-bone-dim">{{metodo.eyebrow}}</p>
+          </div>
+          <h2 class="mt-4 font-serif text-3xl lg:text-4xl text-bone">{{metodo.title}}</h2>
+          <p class="mt-4 font-serif text-lg leading-relaxed text-bone-dim">{{metodo.intro}}</p>
+          <div class="mt-10 space-y-8">
+            <!--EACH:metodo.pilares-->
+            <div class="border-l border-line pl-6">
+              <h3 class="font-serif text-xl text-bone">{{num}} · {{title}}</h3>
+              <p class="mt-2 text-[15px] font-light leading-relaxed text-bone-dim">{{text}}</p>
+            </div>
+            <!--ENDEACH-->
+          </div>
+        </section>
+        <!--ENDIF-->
+
+        <!--IF:sections.processo-->
+        <hr class="my-16 border-line" />
+        <section id="processo" class="scroll-mt-28">
+          <div class="flex items-baseline gap-4">
+            <span class="font-mono text-sm text-amber">§ 02</span>
+            <p class="font-mono text-[11px] uppercase tracking-[0.3em] text-bone-dim">{{processo.eyebrow}}</p>
+          </div>
+          <h2 class="mt-4 font-serif text-3xl lg:text-4xl text-bone">{{processo.title}}</h2>
+          <p class="mt-4 font-serif text-lg leading-relaxed text-bone-dim">{{processo.intro}}</p>
+          <ol class="mt-10 space-y-6">
+            <!--EACH:processo.steps-->
+            <li class="flex gap-5">
+              <span class="font-mono text-sm text-amber shrink-0 pt-1">{{num}}</span>
+              <div>
+                <h3 class="font-serif text-lg text-bone">{{title}}</h3>
+                <p class="mt-1 text-[15px] font-light leading-relaxed text-bone-dim">{{text}}</p>
+              </div>
+            </li>
+            <!--ENDEACH-->
+          </ol>
+        </section>
+        <!--ENDIF-->
+
+        <!--IF:sections.depoimentos-->
+        <hr class="my-16 border-line" />
+        <section id="depoimentos" class="scroll-mt-28">
+          <div class="flex items-baseline gap-4">
+            <span class="font-mono text-sm text-amber">§ 03</span>
+            <p class="font-mono text-[11px] uppercase tracking-[0.3em] text-bone-dim">{{depoimentos.eyebrow}}</p>
+          </div>
+          <h2 class="mt-4 font-serif text-3xl lg:text-4xl text-bone">{{depoimentos.title}}</h2>
+          <div class="mt-10 space-y-10">
+            <!--EACH:depoimentos.items-->
+            <figure>
+              <blockquote class="font-serif text-2xl leading-snug text-bone">“{{quote}}”</blockquote>
+              <figcaption class="mt-3 text-sm text-bone-dim">— {{author}}, <span class="font-mono uppercase tracking-wider text-[11px]">{{role}}</span></figcaption>
+            </figure>
+            <!--ENDEACH-->
+          </div>
+        </section>
+        <!--ENDIF-->
+      </article>
+    </div>
+  </div>
+
+  <!--INCLUDE:partials/cta.html-->
+  </main>
+<!--INCLUDE:partials/footer.html-->
+<!--INCLUDE:partials/scripts.html-->

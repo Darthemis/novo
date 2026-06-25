@@ -1,0 +1,17 @@
+# Build (gerado pelo build.js — Vercel regenera no deploy)
+dist/
+
+# Vercel
+.vercel/
+
+# Dependências (caso adicione build no futuro)
+node_modules/
+
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Sistema
+.DS_Store
+Thumbs.db
