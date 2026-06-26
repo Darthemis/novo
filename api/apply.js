@@ -153,7 +153,7 @@ function renderNotifyEmail(l) {
        <td style="padding:10px 28px;color:#0C0C0C;font:400 15px/1.5 -apple-system,Segoe UI,Arial,sans-serif;border-bottom:1px solid #E6E0D6">${esc(v)}</td>
      </tr>`;
 
-  return `<!doctype html><html><body style="margin:0;background:#0C0C0C">
+  return `<!doctype html><html><head><meta charset="utf-8"></head><body style="margin:0;background:#0C0C0C">
   <div style="background:#0C0C0C;padding:32px 16px;font-family:-apple-system,Segoe UI,Arial,sans-serif">
     <div style="max-width:580px;margin:0 auto;background:#F4F1EC;border-radius:16px;overflow:hidden">
       <div style="background:#0C0C0C;padding:24px 28px;border-bottom:2px solid #C4922A">
@@ -222,7 +222,7 @@ function renderAckEmail(l) {
        <td style="padding:6px 0 6px 16px;color:#0C0C0C;font:400 14px/1.5 -apple-system,Segoe UI,Arial,sans-serif">${esc(v)}</td>
      </tr>`;
 
-  return `<!doctype html><html><body style="margin:0;background:#0C0C0C">
+  return `<!doctype html><html><head><meta charset="utf-8"></head><body style="margin:0;background:#0C0C0C">
   <div style="background:#0C0C0C;padding:32px 16px;font-family:-apple-system,Segoe UI,Arial,sans-serif">
     <div style="max-width:580px;margin:0 auto;background:#F4F1EC;border-radius:16px;overflow:hidden">
       <div style="background:#0C0C0C;padding:24px 28px;border-bottom:2px solid #C4922A">
